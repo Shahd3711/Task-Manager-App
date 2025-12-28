@@ -5,5 +5,5 @@ I help users:
 - Delete tasks
 - Track progress
 
-Built for Git & GitHub lovers.
+Built for Git & GitHub Geeks.
 
